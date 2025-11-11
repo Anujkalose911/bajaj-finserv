@@ -4,7 +4,7 @@ async function main() {
   try {
     const res1 = await axios.post("https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA", {
         name:"Anuj R Kalose",
-        regno:"U25UV22T029006",
+        regNo:"U25UV22T029006",
         email:"anuj.kalose@gmail.com"
     });
 
