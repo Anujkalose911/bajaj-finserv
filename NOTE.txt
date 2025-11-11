@@ -1,0 +1,3 @@
+This project was done using Node.js instead of Java Spring Boot.
+Hence, no .jar file is generated.
+All the required steps and logic are implemented in Node.js
